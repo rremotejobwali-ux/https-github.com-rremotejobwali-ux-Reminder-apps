@@ -1,0 +1,5 @@
+{
+  "name": "Reminder apps",
+  "description": "A smart, AI-powered reminder application that allows users to create tasks using natural language or manual entry. Features intelligent parsing of dates and priorities using Gemini.",
+  "requestFramePermissions": []
+}
